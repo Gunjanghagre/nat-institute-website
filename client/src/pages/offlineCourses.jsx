@@ -1,18 +1,7 @@
-import coursesData from "../data/coursesData";
-import CourseCard from "../component/CourseCard";
-function OfflineCourses() {
-  const offlineCourses = coursesData.filter(
-    (course) => course.mode === "offline"
-  );
+import CoursesList from "../component/CoursesList";
 
-  return (
-    <div className="p-8">
-      <h2 className="text-2xl font-bold mb-4">Offline Courses</h2>
-      {offlineCourses.map((course) => (
-        <CourseCard key={course.id} course={course} />
-      ))}
-    </div>
-  );
+function OfflineCourses() {
+  return <CoursesList mode="offline" title="Offline Courses" />;
 }
 
 export default OfflineCourses;
