@@ -10,7 +10,7 @@ import Login from "./pages/login";
 import Navbar from "./component/navbar";
 
 function App() {      
-  return (
+  return ( 
     <div>   
   <Navbar />
   <Routes>

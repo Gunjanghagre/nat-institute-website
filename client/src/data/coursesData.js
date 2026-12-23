@@ -38,6 +38,36 @@ const coursesData = [
     category:"Design",
     mode: "online",
     description: "Learn Adobe Photoshop, Illustrator and InDesign.",
+   },
+   {
+    id: 5,
+    image: "/images/cyber-security.jpg",
+    title: "Cyber Security",  
+    duration: "5 months",
+    price: "$550",
+    category:"Technology",
+    mode: "offline",
+    description: "Learn network security, ethical hacking and cryptography.",
+   },
+   {
+    id: 6,
+    image: "/images/healthcare-management.jpg",
+    title: "Healthcare Management",
+    duration: "4 months",
+    price: "$600",
+    category:"Healthcare",
+    mode: "offline",
+    description: "Learn healthcare administration, patient care and medical ethics.",
+   },
+   {
+    id: 7,
+    image: "/images/finance.jpg",
+    title: "Finance and Accounting",
+    duration: "5 months",
+    price: "$500",
+    category:"Finance",
+    mode: "online",
+    description: "Learn financial analysis, accounting principles and investment strategies.",    
    }
 ];
 
