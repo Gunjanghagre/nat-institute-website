@@ -7,8 +7,9 @@ import Accreditation from "./pages/accreditation";
 import Contact from "./pages/contact";
 import About from "./pages/about";
 import Login from "./pages/login";
-import Navbar from "./component/navbar";
-
+import Navbar from "./component/Navbar";
+import CourseDetail from "./pages/courseDetail"; 
+import Join from "./pages/join";  
 function App() {      
   return ( 
     <div>   
@@ -18,13 +19,16 @@ function App() {
     <Route path="/courses" element={<Courses />} />
     <Route path="/courses/offline" element={<OfflineCourses />} />
     <Route path="/courses/online" element={<OnlineCourses />} />
+    <Route path="/course/:id" element={<CourseDetail />} />
     <Route path="/accreditation" element={<Accreditation />} />
     <Route path="/contact" element={<Contact />} />
     <Route path="/about" element={<About />} />
     <Route path="/login" element={<Login />} />
+    <Route path="/courses/:id" element={<CourseDetail />} />
+    <Route path="/join/:id" element={<Join />} /> 
   </Routes>
    </div>   
   )
 } 
 
-export default App 
+export default App   

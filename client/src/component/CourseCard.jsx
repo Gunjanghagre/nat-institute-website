@@ -1,12 +1,17 @@
+import { Link } from "react-router-dom";
+
 function CourseCard({ course }) {
   return (
-    <div className="bg-white rounded shadow-md overflow-hidden">
+    <Link
+      to={`/course/${course.id}`}
+      className="block bg-white rounded shadow-md overflow-hidden hover:shadow-lg transition"
+    >
       <img
         src={course.image}
         alt={course.title}
         className="w-full h-40 object-cover"
       />
-
+     
       <div className="p-4">
         <span className="inline-block bg-blue-600 text-white text-xs px-2 py-1 rounded">
           {course.level}
@@ -18,7 +23,7 @@ function CourseCard({ course }) {
           ₹{course.price.toLocaleString("en-IN")}
         </p>
       </div>
-    </div>
+    </Link>
   );
 }
 
