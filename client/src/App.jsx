@@ -9,7 +9,8 @@ import About from "./pages/about";
 import Login from "./pages/login";
 import Navbar from "./component/Navbar";
 import CourseDetail from "./pages/courseDetail"; 
-import Join from "./pages/join";  
+import Join from "./pages/join"; 
+import Footer from "./component/footer";
 function App() {      
   return ( 
     <div>   
@@ -26,9 +27,11 @@ function App() {
     <Route path="/login" element={<Login />} />
     <Route path="/courses/:id" element={<CourseDetail />} />
     <Route path="/join/:id" element={<Join />} /> 
+    <Route path="/footer" element={<Footer />} />
   </Routes>
-   </div>   
-  )
+  <Footer />
+   </div>     
+  );
 } 
 
 export default App   
