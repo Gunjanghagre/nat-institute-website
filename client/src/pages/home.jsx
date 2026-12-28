@@ -1,5 +1,13 @@
+import HeroSlider from "../component/HeroSlider";
+import TopCourses from "../component/TopCourses";
 
 function Home() {
-  return <h2 className="text-2xl font-bold p-8">Home</h2>
+  return (
+    <div>
+      <HeroSlider />
+      <TopCourses />
+    </div>
+  );
 }
-export default Home
+
+export default Home;
