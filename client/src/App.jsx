@@ -11,6 +11,7 @@ import Navbar from "./component/Navbar";
 import CourseDetail from "./pages/courseDetail"; 
 import Join from "./pages/join"; 
 import Footer from "./component/footer";
+import Register from "./pages/Register";
 function App() {      
   return ( 
     <div>   
@@ -28,6 +29,7 @@ function App() {
     <Route path="/courses/:id" element={<CourseDetail />} />
     <Route path="/join/:id" element={<Join />} /> 
     <Route path="/footer" element={<Footer />} />
+    <Route path="/register" element={<Register />} />
   </Routes>
   <Footer />
    </div>     
